@@ -90,10 +90,8 @@ void wrong_option(char* optName){
     }
 }
 
-listnode* a_option(listnode* listN, int flagT) {
-    if(flagT == 0){
-        listN = sort_list(listN);
-    }
+listnode* a_option(listnode* listN) {
+    listN = sort_list(listN);
     return listN;
 }
 
@@ -232,8 +230,8 @@ void my_ls(int argc, char** argv, listnode* listN) {
         }
     }
     tmpNames = NULL;
-    if(flagA == 1 && fdir == 0){
-        listN = a_option(listN, flagT);
+    if(flagA == 1 && fdir == 0 && flagT == 0){
+        listN = a_option(listN);
     } else if(flagT == 1 && fdir == 0){
         listN = t_option(listN, flagA);
     } else if(fdir == 1){
