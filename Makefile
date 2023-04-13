@@ -1,6 +1,6 @@
 CC = gcc
-CFLAGS = -Wall -Wextra -Werror
 TARGET = my_ls
+CFLAGS = -Wall -Wextra -Werror
 SOURCE = my_ls.c
 
 .PHONY: all fclean
