@@ -1,5 +1,5 @@
 # Welcome to My Ls
-***My Ls**
+***My Ls***
 
 ## Task
 The ls command is one of the more basic commands in Linux. It is designed to list the names and features of files and directories.
